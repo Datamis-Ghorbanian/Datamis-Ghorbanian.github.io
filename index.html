@@ -92,7 +92,7 @@ nav{position:sticky;top:14px;z-index:20;display:flex;justify-content:center;padd
         <div class="row">
           <a class="btn" href="https://www.linkedin.com/in/datamis-ghorbanian">LinkedIn</a>
           <a class="btn" href="#contact">Contact me</a>
-          <a class="btn ghost" href="#experience">See my work</a>
+          <a class="btn ghost" href="#fsae">See my work</a>
         </div>
       </div>
       <div class="hero-pic">
@@ -254,7 +254,7 @@ details[open] .chev{transform:rotate(180deg)}
         </div>
       </details>
 
-      <details open>
+      <details>
         <summary><span class="tag" style="color:var(--fsae)">IC</span><div><h3>Electric paddle shifting system</h3><p>Pneumatic to electric actuator, engine shift cut, and gear estimation</p></div><span class="chev" aria-hidden="true">⌄</span></summary>
         <div class="body">
           <div class="stats">
@@ -328,8 +328,9 @@ details[open] .chev{transform:rotate(180deg)}
 .proj{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center;margin-top:36px}
 .proj img{border-radius:18px;width:100%;aspect-ratio:4/3;object-fit:cover}
 .path{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
-.path span{background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:13.5px;font-weight:500}
-.path span b{color:var(--res)}
+.path a{display:inline-flex;align-items:center;gap:6px;min-height:40px;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:500;text-decoration:none;color:var(--ink);transition:border-color .15s,transform .15s}
+.path a:hover{border-color:var(--res);transform:translateY(-1px)}
+.path a b{color:var(--res)}
 #research .chips span{background:var(--bg);border:1px solid var(--line)}
 .gal img{cursor:zoom-in}
 #lb{position:fixed;inset:0;z-index:50;background:rgb(0 0 0/.85);display:none;place-items:center;padding:24px;cursor:zoom-out}
@@ -344,7 +345,7 @@ details[open] .chev{transform:rotate(180deg)}
       <div>
         <p class="lede" style="margin-top:0">I develop reinforcement learning (RL) agents that let autonomous ground vehicles find their own path to a target and around obstacles, then move those agents from simulation onto real robots.</p>
         <p style="color:var(--mute)">I've carried this project since 2024 in Dr. Hashem Ashrafiuon's Heterogeneous Autonomous Vehicles Laboratory, sponsored by L3Harris, from a summer fellowship to national conferences to an independent study.</p>
-        <div class="path"><span><b>1</b> VURF</span><span><b>2</b> Big East</span><span><b>3</b> NCUR</span><span><b>4</b> ECE 5991</span></div>
+        <div class="path"><a href="#r-vurf"><b>1</b> VURF</a><a href="#r-bigeast"><b>2</b> Big East</a><a href="#r-ncur"><b>3</b> NCUR</a><a href="#r-ece5991"><b>4</b> ECE 5991</a></div>
         <h3 style="font-size:15px;margin:22px 0 8px">Tools and systems</h3>
         <div class="chips">
           <span>Reinforcement learning</span><span>MATLAB</span><span>Simulink</span><span>RL Toolbox</span><span>Quanser QUARC</span><span>Vicon motion capture</span><span>Leishen M10P lidar</span><span>Quanser QBot</span><span>Raspberry Pi</span><span>Arduino Due</span><span>Python</span>
@@ -354,7 +355,7 @@ details[open] .chev{transform:rotate(180deg)}
     </div>
     <div class="acc">
 
-      <details>
+      <details id="r-vurf">
         <summary><span class="tag" style="color:var(--res)">Summer 2024</span><div><h3>VURF fellowship</h3><p>Proposed the project, built the robot, and trained the first agent</p></div><span class="chev" aria-hidden="true">⌄</span></summary>
         <div class="body">
           <p>I was selected for Villanova's Undergraduate Research Fellowship (VURF) grant to start the project as an independent summer study.</p>
@@ -372,7 +373,7 @@ details[open] .chev{transform:rotate(180deg)}
         </div>
       </details>
 
-      <details>
+      <details id="r-bigeast">
         <summary><span class="tag" style="color:var(--res)">March 2025</span><div><h3>BIG EAST research symposium</h3><p>Madison Square Garden, one of five Villanova fellows selected</p></div><span class="chev" aria-hidden="true">⌄</span></summary>
         <div class="body">
           <p>Five students from the 2024 VURF cohort of 49 were selected to represent Villanova at the fourth annual BIG EAST Undergraduate Research Symposium, held at Madison Square Garden before the BIG EAST men's basketball championship. I presented the results as a poster: an agent trained only in simulation that guided the real robot to a target hidden behind obstacles, showing that the virtual results carried over to hardware.</p>
@@ -384,7 +385,7 @@ details[open] .chev{transform:rotate(180deg)}
         </div>
       </details>
 
-      <details>
+      <details id="r-ncur">
         <summary><span class="tag" style="color:var(--res)">April 2025</span><div><h3>NCUR 2025, Pittsburgh</h3><p>National Conference on Undergraduate Research</p></div><span class="chev" aria-hidden="true">⌄</span></summary>
         <div class="body">
           <p>At NCUR I presented the work to researchers from across the country. The key result: an agent trained in a virtual environment and deployed on the UGV navigated to an unseen, obstructed target with no prior exposure to that scenario.</p>
@@ -397,7 +398,7 @@ details[open] .chev{transform:rotate(180deg)}
         </div>
       </details>
 
-      <details>
+      <details id="r-ece5991">
         <summary><span class="tag" style="color:var(--res)">Fall 2026</span><div><h3>ECE 5991 independent study</h3><p>Reinforcement learning for autonomous vehicle path finding on the Quanser QBot</p></div><span class="chev" aria-hidden="true">⌄</span></summary>
         <div class="body">
           <p>This phase moves the project to a Quanser QBot programmed through MATLAB, Simulink and Quanser QUARC, with a Vicon motion capture system for localization and a Leishen M10P lidar for sensing. Before training an RL agent, I built a complete hard-coded navigation system to serve as its baseline and test environment.</p>
@@ -591,6 +592,19 @@ footer a{text-decoration:none;margin-left:14px}
     else if (e.target.closest('#lb')) lb.classList.remove('on');
   });
   addEventListener('keydown', e => { if (e.key === 'Escape') lb.classList.remove('on'); });
+
+  // Research step buttons: scroll to a dropdown and open it
+  const openDrop = id => {
+    const d = document.getElementById(id);
+    if (!d || d.tagName !== 'DETAILS') return false;
+    d.open = true;
+    d.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start'});
+    return true;
+  };
+  document.querySelectorAll('.path a').forEach(a => a.addEventListener('click', e => {
+    if (openDrop(a.getAttribute('href').slice(1))) e.preventDefault();
+  }));
+  if (location.hash) openDrop(location.hash.slice(1));
 
   // Highlight current section in the nav
   const links = [...document.querySelectorAll('.pill a')];
