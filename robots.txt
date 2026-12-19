@@ -1,2 +1,7 @@
+# Only LinkedIn's preview bot may read the page (for the LinkedIn link card)
+User-agent: LinkedInBot
+Allow: /
+
+# Everyone else, including search engines, stays out
 User-agent: *
 Disallow: /
